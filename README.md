@@ -1,6 +1,6 @@
 # Hi, I'm Ranjithnath 👋
 
-**AI Engineer · ML Engineer · Data Scientist · Data Engineer**
+**AI/ML Engineer · Data Scientist · Data Analytics Engineer**
 
 6 years of production experience shipping ML models, NLP pipelines, and data systems across banking (Temenos T24) and telecom (Vodafone AU / TCS). Recently completed an M.S. in Information Systems at Northeastern University (May 2026), where I built multi-agent RAG systems, LLM-powered document intelligence, and real-time analytics platforms.
 
