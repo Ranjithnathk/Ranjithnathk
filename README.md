@@ -1,6 +1,6 @@
 # Hi, I'm Ranjithnath 👋
 
-**AI/ML Engineer · Data Scientist · Data Analytics Engineer**
+**AI Engineer · Data Scientist · Data Analyst**
 
 6 years of production experience shipping ML models, NLP pipelines, and data systems across banking (Temenos T24) and telecom (Vodafone AU / TCS). Recently completed an M.S. in Information Systems at Northeastern University (May 2026), where I built multi-agent RAG systems, LLM-powered document intelligence, and real-time analytics platforms.
 
@@ -19,7 +19,7 @@ I work across the full lifecycle - problem framing, feature engineering, model b
 
 ## 🔬 Featured Projects
 
-### [SignalFlowAI — Decision Intelligence Platform](https://github.com/Ranjithnathk/SignalFlowAI)
+### [SignalFlowAI — Decision Intelligence Platform (Capstone Project)](https://github.com/Ranjithnathk/SignalFlowAI)
 Architected a multi-agent RAG system processing 43M+ e-commerce reviews. Built autonomous LangGraph agents for ingestion, semantic chunking, and retrieval synthesis. Surfaced product trend signals through a Streamlit interface backed by Snowflake and Airflow.
 
 `AWS S3` `Snowflake` `dbt` `Airflow` `LangGraph` `LangChain` `RAG` `Vector Search` `Streamlit` `Python`
@@ -119,8 +119,9 @@ Built a SQL data model and ETL scripts aggregating 260K+ EV records. Designed a 
 
 | Period | Role | Organization |
 |---|---|---|
-| Feb 2022 – Jul 2024 | AI/ML Engineer | Temenos Pvt. Ltd. |
-| Jun 2018 – Feb 2022 | Data Science & Analytics Engineer | Tata Consultancy Services |
+| Dec 2026 – Present | AI Engineer | ViMee Technologies |
+| Feb 2022 – Jul 2024 | Data Scientist | Temenos Pvt. Ltd. |
+| Jun 2018 – Feb 2022 | Data Analyst | Tata Consultancy Services |
 | Sep 2024 – May 2026 | M.S. Information Systems | Northeastern University |
 
 At Temenos, shipped production models for churn prediction (XGBoost, 3.2M+ records), credit risk (AUC 0.89), fraud detection (Isolation Forest), BERT-based document classification, and a RAG internal knowledge tool — all deployed into T24's banking platform via FastAPI, Docker, and MLflow.
@@ -131,7 +132,7 @@ At TCS/Vodafone AU, built churn models on 4.7M+ subscriber records, NLP pipeline
 
 ## 🎯 Currently Open To
 
-**Data Scientist · ML Engineer · AI Engineer · AI/ML Engineer**
+**Data Scientist · Data Analyst · AI Engineer**
 
 Roles where I can own production AI/ML systems end-to-end - from feature engineering and model building through deployment, monitoring, and business impact.
 
